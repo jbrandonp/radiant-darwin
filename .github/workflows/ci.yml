@@ -157,7 +157,7 @@ jobs:
           python scripts/supply_chain_auditor.py --sbom sbom.json --report audit_report_supply_chain.json --strict
 
       - name: Submit SBOM Snapshot to GitHub Dependency Graph
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         if: always()
         continue-on-error: true
         with:
